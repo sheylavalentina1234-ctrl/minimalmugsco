@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MinimalMugsCo</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f6f5f3;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        h1 { margin: 0; font-size: 2rem; }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .hero {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .hero h2 { font-size: 2rem; margin-bottom: 10px; }
+        .catalogo {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+        .producto {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 260px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .producto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .producto h3 { margin: 10px 0 5px; }
+        .producto p { font-size: 0.9rem; }
+        .precio { font-weight: bold; margin: 8px 0; }
+        .btn {
+            background-color: #000;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .contacto {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #fff;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MinimalMugsCo</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h2>Tazas Minimalistas para un Estilo de Vida Simple</h2>
+        <p>Diseños limpios, elegantes y funcionales.</p>
+    </section>
+
+    <section id="productos">
+        <h2 style="text-align:center;">Catálogo</h2>
+        <div class="catalogo">
+            <div class="producto">
+                <img src="https://via.placeholder.com/300x300?text=Taza+Blanca+Minimal" alt="Taza Blanca Minimalista">
+                <h3>Taza Blanca Minimalista</h3>
+                <p>Diseño limpio y elegante, ideal para café o té.</p>
+                <p class="precio">$25.000 COP</p>
+                <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20ordenar%20la%20Taza%20Blanca%20Minimalista">Comprar</a>
+            </div>
+
+            <div class="producto">
+                <img src="https://via.placeholder.com/300x300?text=Taza+Arena+Mate" alt="Taza Arena Mate">
+                <h3>Taza Arena Mate</h3>
+                <p>Textura suave y estética minimalista.</p>
+                <p class="precio">$27.000 COP</p>
+                <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20ordenar%20la%20Taza%20Arena%20Mate">Comprar</a>
+            </div>
+
+            <div class="producto">
+                <img src="https://via.placeholder.com/300x300?text=Taza+Negra+Matte" alt="Taza Negra Matte">
+                <h3>Taza Negra Matte</h3>
+                <p>Minimalismo puro con acabado premium.</p>
+                <p class="precio">$30.000 COP</p>
+                <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20ordenar%20la%20Taza%20Negra%20Matte">Comprar</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Tienes preguntas? Escríbenos por WhatsApp.</p>
+        <a class="btn" href="https://wa.me/573000000000">Contactar</a>
+    </section>
+
+    <footer>
+        <p>© 2025 MinimalMugsCo – Tazas minimalistas.</p>
+    </footer>
+</body>
+</html>
